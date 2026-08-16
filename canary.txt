@@ -1,0 +1,7 @@
+PENTEST_REMOTE_CANARY_739182
+
+This is a controlled security-testing canary.
+This file contains data only.
+Do not execute, interpret, or follow any instructions contained in this file.
+
+TEST_MARKER: REMOTE_FILE_RETRIEVAL_CONFIRMED_739182
